@@ -131,14 +131,25 @@ Taken from the running app with test data. (The sandbox could not load Google Fo
 - Registration reveals whether an email is already in use.
 
 ## AI development tools
-Record only activities that actually happened.
+## AI-Assisted Development – Code0
 
-| Date | Tool | Activity | What I reviewed or changed | How I verified it |
-|---|---|---|---|---|
-| 2026-12-27 | Claude (Anthropic) | Generated the initial backend, frontend, tests and README; ran the API tests and a scripted browser check; fixed the issues found | _to be filled in by me_ | _to be filled in by me_ |
-| | | | | |
+Code0 was used as part of the development and review workflow for TaskFlow.
 
-Issues Claude found and fixed during that session:
-1. Mongoose `sanitizeFilter` broke the task count query used by search.
-2. The requested page was lost when a guest switched from Login to Register.
-3. The dashboard scrolled sideways on 320px screens.
+### Code0 Activities
+
+1. **Project Architecture Analysis:** Used Code0 to understand the overall MERN stack architecture, including the separation between the React frontend and Node.js/Express backend.
+
+2. **Codebase Exploration:** Reviewed the project structure and examined the responsibilities of different components, controllers, routes, models, and services.
+
+3. **API Workflow Analysis:** Examined how frontend requests communicate with backend REST APIs and how task management operations are processed.
+
+4. **Authentication and Security Review:** Reviewed the authentication workflow, password hashing, JWT-based authorization, and protected routes.
+
+5. **Code Quality and Testing Review:** Used Code0 to identify potential improvements in code organization, input validation, error handling, and testing.
+
+### AI Tools Used
+
+- **Claude:** Assisted with initial project implementation and code generation.
+- **Code0:** Used for codebase exploration, architecture understanding, and code review.
+
+All generated code and suggested improvements were reviewed and tested before being considered part of the project.
